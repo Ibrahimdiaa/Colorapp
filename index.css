@@ -1,0 +1,81 @@
+@import "tailwindcss";
+
+@theme {
+  --color-gold-50: #fffef0;
+  --color-gold-100: #fff9c4;
+  --color-gold-200: #fff176;
+  --color-gold-300: #ffee58;
+  --color-gold-400: #ffeb3b;
+  --color-gold-500: #fdd835;
+  --color-gold-600: #f9a825;
+  --color-gold-700: #f57f17;
+  --color-dark-50: #3a3a3a;
+  --color-dark-100: #2d2d2d;
+  --color-dark-200: #252525;
+  --color-dark-300: #1e1e1e;
+  --color-dark-400: #181818;
+  --color-dark-500: #121212;
+  --color-dark-600: #0a0a0a;
+  --color-dark-700: #050505;
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #fdd835 #1e1e1e;
+}
+
+*::-webkit-scrollbar {
+  width: 6px;
+}
+
+*::-webkit-scrollbar-track {
+  background: #1e1e1e;
+}
+
+*::-webkit-scrollbar-thumb {
+  background-color: #fdd835;
+  border-radius: 20px;
+}
+
+@keyframes gradient-x {
+  0%, 100% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+}
+
+@keyframes pulse-gold {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(253, 216, 53, 0.4); }
+  50% { box-shadow: 0 0 20px 10px rgba(253, 216, 53, 0.1); }
+}
+
+.animate-gradient-x {
+  background-size: 200% 200%;
+  animation: gradient-x 3s ease infinite;
+}
+
+.animate-float {
+  animation: float 3s ease-in-out infinite;
+}
+
+.animate-pulse-gold {
+  animation: pulse-gold 2s ease-in-out infinite;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  direction: rtl;
+}
+
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+input[type="number"] {
+  -moz-appearance: textfield;
+}
